@@ -28,7 +28,7 @@ jobs:
           persist-credentials: false
 
       - name: Run jactionlint
-        uses: jdx/jactionlint@a65ab044e916760429068fe5794b8306abdfcbb9 # v2.3.0
+        uses: jdx/jactionlint@72c00452809bcca05b8bc12acdcf15dd7a9c1c5e # v2.6.0
         with:
           advanced-security: true
           # The online checks ask the GitHub API about each action that a
