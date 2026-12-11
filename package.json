@@ -13,8 +13,8 @@
   "dependencies": {
     "@astro-community/astro-embed-vimeo": "^0.3.12",
     "@astro-community/astro-embed-youtube": "^0.5.10",
-    "@astrojs/starlight": "0.43.2",
-    "astro": "7.4.14",
+    "@astrojs/starlight": "0.43.3",
+    "astro": "7.5.1",
     "sharp": "^0.35.6",
     "starlight-image-zoom": "^0.16.3"
   },
